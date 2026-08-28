@@ -3,7 +3,13 @@
 
 #include <iostream>
 
-int main() {
+void printSum(int a,int b);
 
+int main() {
+    printSum(3, 7);
     return 0;
 }
+void printSum(int a, int b){
+    int sum = a + b; // sum dies when the method ends
+    std::cout << sum << std::endl;
+} // a & b die
